@@ -1,0 +1,30 @@
+# --- environment / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+*.tmp
+
+# --- CONFIDENTIAL (take-home brief, section 6): never commit
+# provided data and materials
+data/
+TAKE_HOME_BRIEF.md
+TAKE_HOME_BRIEF.pdf
+DATA_DICTIONARY.md
+# anything built from the data: predictions, models, embeddings, metrics, report
+predictions*.csv
+predictions*.json
+*_review_queue.csv
+*_overrides_log.csv
+reviewer_overrides.csv
+artifacts/
+mlruns/
+*.pkl
+*.npz
+report.pdf
+report/report.html
+report/figures/
+# submission-specific notes
+NOTES.md
+*.zip
